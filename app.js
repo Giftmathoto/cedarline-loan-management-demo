@@ -191,7 +191,7 @@ function renderOverview() {
       <article class="kpi-card"><div class="kpi-card-top">APPLICATIONS TO REVIEW <span class="kpi-card-icon">◷</span></div><strong>${reviewCount}</strong><small>Requires a demo workflow action</small></article>
     </div>
     <div class="workspace-grid">
-      ${tableCard("Recent applications","Latest activity in the sample queue",["REFERENCE","CUSTOMER","AMOUNT","STATUS","ACTIONS"],applicationRows(state.applications.slice().sort((a,b)=>b.submitted.localeCompare(a.submitted)).slice(0,4)))}
+      ${tableCard("Recent applications","Latest activity in the sample queue",["REFERENCE","CUSTOMER","AMOUNT","STATUS","DOCUMENTS","ACTIONS"],applicationRows(state.applications.slice().sort((a,b)=>b.submitted.localeCompare(a.submitted)).slice(0,4)))}
       <section class="workspace-card"><div class="workspace-card-head"><div><h2>Document attention</h2><p>Sample files awaiting review</p></div><span class="status-chip review">${attentionDocs.length} open</span></div><div class="queue-list">${attentionDocs.slice(0,4).map(doc => `<div class="queue-item"><div class="avatar">${initials(doc.customer)}</div><div><strong>${escapeHtml(doc.name)}</strong><small>${escapeHtml(doc.customer)} · ${escapeHtml(doc.id)}</small></div><div class="queue-end">${chip(doc.status)}</div></div>`).join("") || '<p class="muted-copy">All sample documents are verified.</p>'}</div><button class="text-button" data-tab="documents">View document register →</button></section>
     </div>
     <div class="workspace-grid">
