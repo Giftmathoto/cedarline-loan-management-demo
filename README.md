@@ -1,5 +1,7 @@
 # Cedarline Lending — Portfolio Demo
 
+![Validate demo](https://github.com/Giftmathoto/cedarline-loan-management-demo/actions/workflows/ci.yml/badge.svg)
+
 A fictional lending platform built as a portfolio project. It demonstrates three connected experiences:
 
 - **Public website** — a polished landing page, product overview and illustrative repayment calculator.
