@@ -1,0 +1,34 @@
+{
+  "customers": [
+    {"id":"CU-1008","name":"Avery Bennett","email":"avery.bennett@example.test","phone":"+27 71 000 1008","joined":"2026-08-14","status":"Active","loanCount":1},
+    {"id":"CU-1009","name":"Jordan Reed","email":"jordan.reed@example.test","phone":"+27 72 000 1009","joined":"2026-09-03","status":"Active","loanCount":1},
+    {"id":"CU-1010","name":"Mia Carter","email":"mia.carter@example.test","phone":"+27 73 000 1010","joined":"2026-10-21","status":"Application","loanCount":0},
+    {"id":"CU-1011","name":"Noah Ellis","email":"noah.ellis@example.test","phone":"+27 74 000 1011","joined":"2026-11-08","status":"Active","loanCount":1}
+  ],
+  "applications": [
+    {"id":"APP-2098","customerId":"CU-1008","customer":"Avery Bennett","product":"Personal loan","amount":12000,"submitted":"2026-12-02","status":"Under review","documents":"3 of 3"},
+    {"id":"APP-2097","customerId":"CU-1009","customer":"Jordan Reed","product":"Personal loan","amount":7500,"submitted":"2026-11-29","status":"Approved","documents":"3 of 3"},
+    {"id":"APP-2096","customerId":"CU-1010","customer":"Mia Carter","product":"Personal loan","amount":4000,"submitted":"2026-11-28","status":"Awaiting documents","documents":"2 of 3"},
+    {"id":"APP-2095","customerId":"CU-1011","customer":"Noah Ellis","product":"Personal loan","amount":15000,"submitted":"2026-11-23","status":"Declined","documents":"3 of 3"}
+  ],
+  "loans": [
+    {"id":"LN-3018","customerId":"CU-1008","customer":"Avery Bennett","principal":12000,"totalDue":13800,"outstanding":7800,"nextPayment":2300,"dueDate":"2026-12-12","status":"Active"},
+    {"id":"LN-3017","customerId":"CU-1009","customer":"Jordan Reed","principal":7500,"totalDue":8625,"outstanding":0,"nextPayment":0,"dueDate":"2026-11-30","status":"Paid"},
+    {"id":"LN-3016","customerId":"CU-1010","customer":"Mia Carter","principal":4000,"totalDue":4600,"outstanding":2300,"nextPayment":2300,"dueDate":"2026-12-18","status":"Active"},
+    {"id":"LN-3015","customerId":"CU-1011","customer":"Noah Ellis","principal":10000,"totalDue":11500,"outstanding":5750,"nextPayment":2875,"dueDate":"2026-12-20","status":"Active"}
+  ],
+  "documents": [
+    {"id":"DOC-701","customerId":"CU-1008","customer":"Avery Bennett","name":"Proof of identity","type":"Identity","uploaded":"2026-12-02","status":"Verified"},
+    {"id":"DOC-702","customerId":"CU-1008","customer":"Avery Bennett","name":"Proof of address","type":"Address","uploaded":"2026-12-02","status":"Under review"},
+    {"id":"DOC-703","customerId":"CU-1008","customer":"Avery Bennett","name":"Proof of income","type":"Income","uploaded":"2026-12-02","status":"Verified"},
+    {"id":"DOC-704","customerId":"CU-1010","customer":"Mia Carter","name":"Proof of identity","type":"Identity","uploaded":"2026-11-28","status":"Verified"},
+    {"id":"DOC-705","customerId":"CU-1010","customer":"Mia Carter","name":"Proof of income","type":"Income","uploaded":"2026-11-28","status":"Additional information"},
+    {"id":"DOC-706","customerId":"CU-1011","customer":"Noah Ellis","name":"Proof of address","type":"Address","uploaded":"2026-11-23","status":"Verified"}
+  ],
+  "payments": [
+    {"id":"PAY-8051","loanId":"LN-3018","customerId":"CU-1008","customer":"Avery Bennett","amount":2300,"date":"2026-11-12","method":"Demo EFT","status":"Recorded"},
+    {"id":"PAY-8050","loanId":"LN-3018","customerId":"CU-1008","customer":"Avery Bennett","amount":1800,"date":"2026-10-12","method":"Demo EFT","status":"Recorded"},
+    {"id":"PAY-8049","loanId":"LN-3017","customerId":"CU-1009","customer":"Jordan Reed","amount":8625,"date":"2026-11-30","method":"Demo EFT","status":"Recorded"},
+    {"id":"PAY-8048","loanId":"LN-3015","customerId":"CU-1011","customer":"Noah Ellis","amount":2875,"date":"2026-11-20","method":"Demo EFT","status":"Recorded"}
+  ]
+}
