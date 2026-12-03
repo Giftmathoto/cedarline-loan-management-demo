@@ -1,0 +1,15 @@
+{
+  "name": "cedarline-lending-demo",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Fictional lending platform portfolio demo: public website, customer portal and management workspace.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test",
+    "check": "node --check app.js && node --check scripts/serve.mjs && node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
